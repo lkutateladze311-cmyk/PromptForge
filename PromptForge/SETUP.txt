@@ -1,0 +1,197 @@
+PROMPTFORGE REACT 3.6.2   |   WINDOWS QUICK START
+
+1. Stop any older PromptForge or Vite server with Ctrl+C. Extract the full ZIP
+   to a new folder. Keep your existing project until you check your work.
+2. With Node.js 24 or newer installed, double-click Start PromptForge.cmd.
+   Keep its window open. Or use npm.cmd start beside package.json.
+3. Open http://127.0.0.1:5173 if the browser does not open. Use this address
+   for browser drafts and projects. Opening index.html or Live Server skips
+   the account server.
+4. Already have an account? Sign in the same way you did before. For Google
+   or email, set up the service below first if it is missing.
+5. For local access without credentials from a provider, choose Sign in >
+   Create account. Use a username and a passphrase of at least 15 characters.
+   Save the recovery key. Remember me keeps a session for up to 30 days.
+   Sign out on shared devices from the account menu.
+
+SET UP GEMINI FOR FREE-TIER USE
+
+1. Verify your dedicated Google AI Studio project is on the Free tier and
+   has no billing attached. Keep AI off if you cannot verify this.
+2. Stop the app. Run Set up Gemini.cmd. Save the key after GEMINI_API_KEY=
+   in %LOCALAPPDATA%\PromptForge\gemini.env and close Notepad. A nonempty
+   server environment key takes precedence. Never share your key.
+3. Restart, sign in and open Settings > Owner dashboard. Use the private
+   owner code from the console. Choose Gemini. Select only models you have
+   verified free, confirm, enable, then test Hydrogen. Live needs its own
+   successful text check. Reconfirm at restart or midnight Pacific time.
+4. See GEMINI-SETUP.md before using external AI. Keep sensitive work local.
+   All users, including the owner, share 18 provider attempts per day by
+   default. Local cleanup is free. Free plan credits are 15 per UTC month.
+   Review the displayed credit cost before requesting a multi-pass result.
+
+TROUBLESHOOTING
+
+If npm reports ENOENT for package.json, open the extracted PromptForge
+folder that contains package.json and server.cjs. Double-click Start
+PromptForge.cmd there. No npm install is required to see the finished app.
+
+PREVIEW INSIDE VS CODE
+
+1. Install Node.js 24 or newer and use an up-to-date desktop VS Code.
+   Stop the previous PromptForge server with Ctrl+C before launching.
+2. Double-click Open in VS Code.cmd. Or choose File > Open Folder in VS Code
+   and open the extracted PromptForge folder containing package.json.
+3. Press F5. If prompted for a launch configuration, select PromptForge in
+   VS Code. Drag the browser tab to the right edge of the editor to view it
+   beside src/Studio.jsx. Shift+F5 stops the server. The server messages and
+   private setup codes appear in View > Debug Console. Keep those private.
+4. To see saved React changes, stop the preview, open Terminal > New Terminal,
+   run npm.cmd ci once inside the project, then press F5 again. Edit the
+   heading around line 361 in src/Studio.jsx and save with Ctrl+S. Wait a few
+   seconds for the page to reload. Change the colors in src/index.css.
+   Without the dependencies, F5 serves the included build.
+
+If F5 starts the server but no tab opens, press Ctrl+Shift+P, choose
+Browser: Open Integrated Browser and enter http://127.0.0.1:5173 or the
+address from the Debug Console. On older VS Code releases, update VS Code
+or open that URL in a regular browser. If the server is stopped, run
+npm.cmd start in the project folder. Use one running copy at a time.
+Use a regular browser for Google login and for existing browser-only drafts.
+The editor browser has separate storage. Live Server cannot run the Node API.
+
+See docs/VS-Code.png for a split view and docs/Classic.png for the full app.
+The split view shows a guest preview in VS Code for the Web. The desktop
+integrated browser has different controls.
+
+PROMPT STUDIO
+
+Classic restores the charcoal and orange colors from Week 14 and is the
+default on first launch. Use the theme button near Sign in to cycle through
+Midnight, Graphite and Classic. To make more room, click the
+sidebar icon near the PromptForge logo. These choices persist in this browser.
+
+1. Pick Text, Photo, Video or Game. Type your idea or click + to import
+   plain text from a small TXT, Markdown, CSV or JSON file. The file text
+   becomes part of the idea. Avoid importing secrets.
+2. After you start typing, use the quick settings or choose Customize to
+   see all fields. Use the arrow to generate a prompt. On a computer,
+   Enter generates and Shift+Enter adds a line. Ctrl+Enter also works.
+3. Choose Edit brief to revise the source, or Edit prompt to change the
+   result. Done closes the editor. Click Save or press Ctrl+S to save a
+   project. Copy prompt and the download button use your current text.
+4. Click Prompt studio in the top bar to switch studios. Click the logo
+   to return home. Press Ctrl+K to search and use the arrow keys and Enter
+   to open an item. Alt+N starts a new prompt.
+5. Recent items appear in the sidebar. Generating a new prompt records
+   the idea and its fields with your result in History. Guest history is
+   stored in this browser. Signed-in history uses the account server.
+
+CONNECT GOOGLE AND EMAIL ON THIS COMPUTER
+
+Read PromptForge-Sign-In-Guide.pdf for screenshots and clickable links.
+Keep the server window open. The 12-character Sign-in setup code changes
+after each save and restart. The private owner code is a different code.
+Never share keys, the downloaded Google JSON, or screenshots of these codes.
+
+Keeping a local account
+    Sign in with your existing username first. Open Settings > Sign-in setup
+    to enable services. Then under Sign-in methods choose Link email and
+    confirm your password and email code. Choose Link Google and use the
+    matching Google address. You can also link Gmail directly. A separate
+    account cannot be merged later. For a new account, sign in by email
+    first and link Google in Settings if you want to use both.
+
+Google
+    1. Open https://console.cloud.google.com/auth/overview and create or
+       select a project. Click Get started if prompted. Complete Branding,
+       support and contact email. For personal Gmail choose External. In
+       Testing, add your address under Audience > Test users.
+    2. Select Clients > Create client > Web application. Name it PromptForge.
+       Under Authorized redirect URIs add this exact address
+       http://127.0.0.1:5173/auth/google/callback
+       If you changed the port use the URL displayed in the app instead.
+    3. Click Create. Download the JSON while the full secret is available.
+       In PromptForge open Settings > Sign-in setup > Google. Choose the
+       JSON file or enter the client ID and full secret manually. Enter the
+       latest Sign-in setup code. Click Save Google setup.
+    4. Use Link Google for an existing workspace or Continue with Google
+       for an existing Google login or a new account.
+
+Email
+    1. Keep delivery disabled unless your existing Resend account is verified
+       free with no overage risk. Confirm free delivery in Sign-in setup.
+       You can now do this without editing .env or restarting.
+       Open https://resend.com/api-keys and create a Sending access key.
+    2. In PromptForge open Settings > Sign-in setup > Email codes. Choose
+       Test with my own Resend inbox. Paste the key starting with re_ and
+       the latest Sign-in setup code. Choose Save email setup.
+    3. Use Link email from a local account or Continue with email at sign-in.
+       In test mode use the exact email address registered with Resend.
+       Click Send code. Enter the latest eight digits in the same browser
+       within ten minutes and click Verify code. Check spam if necessary.
+    4. To send to others, add a domain you own at https://resend.com/domains.
+       Publish the requested DNS records and wait until it shows Verified.
+       In Email codes choose Send from a verified domain. Enter a sender on
+       that domain, an authorized key and the latest setup code, then save.
+
+Saving checks the format. Verify each service by signing in. The wizard
+stores unencrypted provider secrets in %LOCALAPPDATA%\PromptForge\sign-in.json.
+Keep this folder and backups private. Use Remove saved settings with the
+latest setup code to revert a provider to the server configuration.
+
+RECOVERY AND PASSWORD CHANGES
+
+Use Sign in > Forgot password? and enter your local username, recovery key
+and a new passphrase. Save the replacement recovery key. You can also change
+your password from Settings while signed in using your current password.
+Each change or reset ends other sessions and invalidates the previous key.
+If you lose both the password and key, there is no local bypass.
+
+YOUR EXISTING WEEK 14 PROJECT
+
+The extracted app runs independently. Accounts, projects and history
+from versions 2.0 through 3.0 use the same Windows profile database. For a backup, stop the old
+server, press Win+R, enter %LOCALAPPDATA%\PromptForge and privately copy
+the data folder. Use the same browser profile and address for guest saves.
+Making a new username creates a separate workspace. For old email-code or
+Google accounts keep using the original method. Copy your own .env privately
+beside package.json if you run the new copy and need those services.
+
+Optional in-place upgrade of a Week 14 Vite starter or saved Week 14 build
+    Extract outside your project. Start Update Week 14.cmd from the extracted
+    copy and choose your existing week 14 folder. Check the path before typing
+    UPDATE. This preserves .env and existing dependencies, backs up files it
+    replaces and opens the app. It stops if it detects unexpected changes to
+    existing PromptForge source. Use the standalone copy if you have custom
+    source edits. The backup folder is printed in the window and contains
+    Restore Week 14.cmd. Stop the app before restoring. Restoring code does
+    not roll back account data.
+
+Users upgrading from old permanent invitation codes should follow the migration
+section in PROMPTFORGE.md before registering. The older migration tool assigns
+a mailbox for verification. It needs working email delivery to complete sign-in.
+The private owner code is separate from all account passwords.
+
+ALTERNATIVE SERVER SETTINGS
+
+Run Configure PromptForge.cmd to edit your private .env, save and restart.
+Keep credentials out of public/ and source control. Local wizard settings
+take priority for each configured service. To configure by environment,
+set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET for a web client and/or
+RESEND_API_KEY and EMAIL_FROM for an authorized sender.
+
+Anyone with access to the local app can register by default and share the
+server's AI quota. Use PF_LOCAL_ACCOUNTS=0 to turn off local accounts.
+
+Public hosting
+    Local passwords are for private loopback use. Public and production
+    configurations disable this method. Use separate profiles and service
+    credentials before deployment. Read PROMPTFORGE.md and run Check launch
+    setup.cmd. A local install does not enable live payments or publish a site.
+
+DEVELOPMENT
+
+Open the folder with package.json in VS Code. To edit React, stop the server,
+then run npm.cmd ci and npm.cmd run dev. After editing, stop the watcher and
+run npm.cmd run build. Use npm.cmd start to serve the compiled app.

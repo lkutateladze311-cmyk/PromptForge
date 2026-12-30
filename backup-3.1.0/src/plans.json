@@ -1,0 +1,72 @@
+{
+  "Free": {
+    "cents": 0,
+    "limit": 15,
+    "projects": 5,
+    "templates": 25,
+    "seats": 1,
+    "passes": 1,
+    "manual": false,
+    "batch": 1,
+    "priority": 1,
+    "badge": "",
+    "history": 40,
+    "versions": 0
+  },
+  "Premium": {
+    "cents": 599,
+    "limit": 100,
+    "projects": 50,
+    "templates": 100,
+    "seats": 1,
+    "passes": 1,
+    "manual": false,
+    "batch": 1,
+    "priority": 2,
+    "badge": "",
+    "history": 250,
+    "versions": 10
+  },
+  "Business": {
+    "cents": 1999,
+    "limit": 400,
+    "projects": 250,
+    "templates": 200,
+    "seats": 1,
+    "passes": 2,
+    "manual": true,
+    "batch": 5,
+    "priority": 3,
+    "badge": "Most Popular",
+    "history": 500,
+    "versions": 40
+  },
+  "Ultra": {
+    "cents": 8099,
+    "limit": 1500,
+    "projects": null,
+    "templates": null,
+    "seats": 1,
+    "passes": 4,
+    "manual": true,
+    "batch": 10,
+    "priority": 4,
+    "badge": "Professional Power",
+    "history": 1500,
+    "versions": null
+  },
+  "Astra Enterprise": {
+    "cents": 14999,
+    "limit": 3000,
+    "projects": null,
+    "templates": null,
+    "seats": 5,
+    "passes": 4,
+    "manual": true,
+    "batch": 12,
+    "priority": 5,
+    "badge": "Built for Teams",
+    "history": 3000,
+    "versions": null
+  }
+}

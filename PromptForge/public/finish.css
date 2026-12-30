@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #101011 url("/dusk.webp") center top / auto 48vh no-repeat;
+  color: #faf9f8;
+  font: 16px/1.55 system-ui;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 20px;
+}
+main {
+  max-width: 495px;
+  width: 100%;
+  padding: 32px;
+  border: 1px solid #323235;
+  border-radius: 18px;
+  background: #1b1b1d;
+  box-shadow: 0 18px 90px #08050466;
+}
+h1 {
+  font-size: 27px;
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
+p {
+  color: #c1c0c5;
+}
+a {
+  color: #ffa171;
+  display: inline-block;
+  margin: 8px 10px 0 0;
+}
